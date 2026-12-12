@@ -4,7 +4,7 @@
   <img src="./icons/claude.svg" width="64" alt="Claude" />
   <img src="./icons/chatgpt.svg" width="64" alt="ChatGPT" />
   <img src="./icons/n8n.svg" width="64" alt="n8n" />
-  <img src="./icons/langchain.svg" width="64" alt="LangChain" />
+  <img src="./icons/langgraph.svg" width="64" alt="LangGraph" />
   <img src="./icons/higgsfield.svg" width="64" alt="Higgsfield" />
   <br/>
   <img src="https://skillicons.dev/icons?i=py" width="64" alt="Python" />
